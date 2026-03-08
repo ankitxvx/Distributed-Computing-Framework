@@ -106,14 +106,5 @@ DistributedComputingFramework/
 └── docs/                  # Documentation
 ```
 
-## Contributing
-
-Contributions are welcome! Please read CONTRIBUTING.md for details.
-
-## License
-
-MIT License - see LICENSE file for details.
-
-## Contact
-
-For questions or issues, please open an issue on the repository.
+ 
+ 
