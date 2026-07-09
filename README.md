@@ -10,8 +10,7 @@ A high-performance distributed computing framework built with C++ and MPI (Messa
 - **Fault Tolerance**: Automatic retry mechanisms and node failure handling
 - **Scalability**: Support for adding/removing compute nodes dynamically
 
-## Project Timeline
-**August 2022 - November 2022**
+ 
 
 ## Architecture
 
